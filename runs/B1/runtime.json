@@ -1,0 +1,12 @@
+{
+  "device": "cuda",
+  "torch": "2.10.0+cu128",
+  "hashes": {
+    "B/build.py": "6a5a1248d093c15ab9d124b628db1a0e2e230442a21b9c26ca6fc2913608a2a3",
+    "B/lexicon.py": "30efa4c536f1f8de8fd6b65b5e708b66ce738954a0ebb6690c7bdbec7ebcae8a",
+    "B/model.json": "8c20c3efab3701ea0dc68f807a71a558b926c9cb22f297d37aaf153c83419ead",
+    "B/model.py": "c356eaa8b2beb08b6694ed78518c01dd9630904b79c37007c0209e57775eaa3c",
+    "B/statistics_b.py": "9597a6945607737524d2e5740ad48aa258e3471ed1bec560b114a470e916286e",
+    "B/weights.npz": "1d232a9c963d1111417c0bcee0ab2d2ac06560b434ea1d1f67a11ca3d636fac2"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "A": {
+    "path": "A",
+    "status": "frozen",
+    "seal": {
+      "A/build.py": "d43099ab1412c6a3c4836f4c4df3de091d5a1cf72617c12835ccbc9f18243e16",
+      "A/lexicon.py": "30efa4c536f1f8de8fd6b65b5e708b66ce738954a0ebb6690c7bdbec7ebcae8a",
+      "A/model.json": "048ffea84d5d7a4a86ced79f95ded51b5ff12cca5fb7593497795724ff1b8122",
+      "A/model.py": "5c52b3942324dfab73d3a54e9b07f1fde6fc85aa6b85706b54c712d1175e6ba6",
+      "A/weights.npz": "32d310341db55d531ced73c5814ba7b07b6a5c2f237d5953fb65ff0b661833e8"
+    }
+  },
+  "B": {
+    "path": "B",
+    "status": "frozen",
+    "config": "B6/intent",
+    "seal": {
+      "B/build.py": "315aebe071bfe35df2e19b810ce36fd336cbc0c1fa74886f8e9cf6933f43a169",
+      "B/lexemes.json": "9359e4aa2635c38914441997d223fa1beb18f1e41d1e32eb450a089d6773c5f3",
+      "B/lexicon.py": "925b8d877846285d2f6e9f96226c4b9a3e9b5f74ac7dca54037dc0c335d10265",
+      "B/model.json": "ca8a57a3607c0139401c319487f071c9642c60c517ffb6255ab59763416879b2",
+      "B/model.py": "4db3486e81843b546d30d6e484b72787864982d77d362d08e2a93c178c53367a",
+      "B/poetics.py": "beb16fd1f8a0c4e6e9263d9884e64d3e3533428682ed8b074368ce0f167a2c06",
+      "B/statistics_b.py": "4e7aa1150ff10077286187fe7147a9959ac177f96893b466b6158584c1fb9bbd",
+      "B/weights.npz": "03b9b3d909016f57adc2552b53e276e7582a03572a2f1fa759e446de615d39ab"
+    }
+  },
+  "literary_winner": null,
+  "last_event": {
+    "id": "AUDIT",
+    "time": "2026-12-29T15:07:11+00:00",
+    "message": "第一轮研究已封存。A 与 B6 均可离线作五绝，重建两份权重完全一致，Colab 768 首复验通过。单名 AI 盲评 B 7 胜 A 3 胜 2 平，证据不足以判定胜负。",
+    "evidence": "reports/审计.md",
+    "status": "done"
+  },
+  "reader": {
+    "wins": {
+      "A": 3,
+      "B": 7,
+      "平": 2
+    },
+    "sign_p": 0.34375,
+    "mean": {
+      "A": [
+        3.0833333333333335,
+        3.3333333333333335,
+        3,
+        3.25
+      ],
+      "B": [
+        3.25,
+        3.6666666666666665,
+        3.1666666666666665,
+        3.5
+      ]
+    },
+    "total": {
+      "A": 12.666666666666666,
+      "B": 13.583333333333334
+    }
+  },
+  "recommended_entry": "B6 / intent, 仅表示默认生成器",
+  "report": "reports/研究报告.md",
+  "frozen": true
+}

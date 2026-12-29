@@ -1,0 +1,163 @@
+{
+  "updated": "2026-12-29T15:07:11+00:00",
+  "jobs": [
+    {
+      "id": "A0",
+      "group": "A",
+      "task": "手工语义、格律与注意力回归，锁定文件",
+      "depends": [],
+      "status": "done",
+      "evidence": "runs/A/check.json"
+    },
+    {
+      "id": "DATA",
+      "group": "B",
+      "task": "取得公开数据、作者切分与去重",
+      "depends": [
+        "A0"
+      ],
+      "status": "done",
+      "evidence": "reports/DATA_MANIFEST.json"
+    },
+    {
+      "id": "B0",
+      "group": "B",
+      "task": "非梯度投影、共现与转移证据",
+      "depends": [
+        "DATA"
+      ],
+      "status": "done",
+      "evidence": "runs/B/statistics.json"
+    },
+    {
+      "id": "B1",
+      "group": "B",
+      "task": "开发集对照与消融，检查失败样本",
+      "depends": [
+        "B0"
+      ],
+      "status": "done",
+      "evidence": "runs/B1/scan.json"
+    },
+    {
+      "id": "B2",
+      "group": "B",
+      "task": "调整末句生成顺序，引入不同转折",
+      "depends": [
+        "B1"
+      ],
+      "status": "done",
+      "evidence": "runs/B2/scan.json"
+    },
+    {
+      "id": "B3",
+      "group": "B",
+      "task": "时间变化与跨句冲突",
+      "depends": [
+        "B2"
+      ],
+      "status": "done",
+      "evidence": "runs/B3/scan.json"
+    },
+    {
+      "id": "B4",
+      "group": "B",
+      "task": "场景偏好与稀疏投影",
+      "depends": [
+        "B3"
+      ],
+      "status": "done",
+      "evidence": "runs/B4/scan.json"
+    },
+    {
+      "id": "B5",
+      "group": "B",
+      "task": "跨句语义筛选",
+      "depends": [
+        "B4"
+      ],
+      "status": "done",
+      "evidence": "runs/B5/scan.json"
+    },
+    {
+      "id": "B6",
+      "group": "B",
+      "task": "统计投影量化与候选选择",
+      "depends": [
+        "B5"
+      ],
+      "status": "done",
+      "evidence": "runs/B6/scan.json"
+    },
+    {
+      "id": "B_LOCK",
+      "group": "B",
+      "task": "封存 B6，校验同构浮点对照",
+      "depends": [
+        "B6"
+      ],
+      "status": "done",
+      "evidence": "reports/locked.json"
+    },
+    {
+      "id": "SAMPLE",
+      "group": "AB",
+      "task": "固定题目生成、盲评材料",
+      "depends": [
+        "B_LOCK"
+      ],
+      "status": "done",
+      "evidence": "reports/blind.json"
+    },
+    {
+      "id": "TEST",
+      "group": "AB",
+      "task": "封存测试、查重、存储、吞吐、离线复现",
+      "depends": [
+        "SAMPLE"
+      ],
+      "status": "done",
+      "evidence": "reports/metrics.json"
+    },
+    {
+      "id": "BLIND",
+      "group": "AB",
+      "task": "匿名文学评阅并揭盲",
+      "depends": [
+        "TEST"
+      ],
+      "status": "done",
+      "evidence": "reports/盲评.md"
+    },
+    {
+      "id": "CLOUD",
+      "group": "AB",
+      "task": "Colab 独立环境对照",
+      "depends": [
+        "BLIND"
+      ],
+      "status": "done",
+      "evidence": "reports/colab.json"
+    },
+    {
+      "id": "REPLAY",
+      "group": "AB",
+      "task": "隔离重构、离线与断点检查",
+      "depends": [
+        "CLOUD"
+      ],
+      "status": "done",
+      "evidence": "reports/replay.json"
+    },
+    {
+      "id": "AUDIT",
+      "group": "AB",
+      "task": "独立技术检查与局限记录",
+      "depends": [
+        "REPLAY"
+      ],
+      "status": "done",
+      "evidence": "reports/审计.md"
+    }
+  ]
+}

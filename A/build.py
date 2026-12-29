@@ -1,0 +1,120 @@
+"""Compile only manually authored constants and lexical features. No corpus input."""
+import json
+import numpy as np
+from pathlib import Path
+from lexicon import ORDER,TAGS,TOPIC,words,METER
+HERE=Path(__file__).resolve().parent
+def compile_weights(rows):
+    for x in rows:
+        for tag,keys in {'春':'杏柳燕莺', '秋':'雁荻','暮':'暮晚夕斜','晓':'晓晨','夜':'夜月','雪':'雪','雨':'雨','江':'舟船艇潮','山':'山岭','庭':'院户窗门','村':'村','光':'烛','风':'风'}.items():
+            if any(c in keys for c in x['w']) and tag not in x['tags']:x['tags']+=tag
+    n=len(rows)
+    f={}; E=[]
+    def group(name,keys,field):
+        start=len(E)
+        for k in keys:E.append([float(k in field(x)) for x in rows])
+        f[name]=slice(start,len(E))
+    args=sorted({x['give'] for x in rows if x['give']})
+    rh=sorted({x['r'] for x in rows if x['r']})
+    turns='ear near person loss path far'.split()
+    chars=sorted(set(''.join(x['w'] for x in rows)))
+    group('tag',TAGS,lambda x:x['tags'])
+    group('arg',args,lambda x:[x['give']])
+    group('turn',turns,lambda x:x['turn'].split())
+    group('rhyme',rh,lambda x:[x['r']])
+    group('spell',chars,lambda x:x['w'])
+    E=np.array(E,dtype='f').T.copy()
+    H=['title','link','scene','turn','rhyme','balance','agent']
+    # W_Q and W_K have a positional part (12) and content part (20).
+    # The key part and positional embeddings are fixed identity maps.
+    P=np.zeros((len(H),12,12),dtype='f')
+    P[0,:,0]=17
+    P[1]=np.eye(12)*17
+    P[2,:,0]=-8
+    P[3,:,9]=17
+    P[4,:,6]=17
+    P[5,3,1]=P[5,5,3]=P[5,8,6]=P[5,11,9]=15
+    P[6,2,1]=P[6,5,4]=P[6,8,7]=P[6,11,10]=17
+    gain=np.array([0,0,.22,0,0,.08,0],dtype='f')
+    chunks=[]; U=[]; gates=[]; W=[]; biases=[]
+    def val(h,field):
+        s=f[field]; idx=list(range(s.start,s.stop))
+        off=len(chunks); chunks.extend((H.index(h),j) for j in idx)
+        U.extend([np.zeros(n,'f') for j in idx])
+        return slice(off,len(chunks))
+    def linear(h,field,weights):
+        s=val(h,field); U[s]=list(weights)
+    def rect(h,field,positions,weights,threshold=.25):
+        # Hidden units read one head channel and a positional bias.
+        s=val(h,field)
+        for j,w in zip(range(s.start,s.stop),weights):
+            gates.append(j); W.append(w)
+            biases.append([-threshold if k in positions else -12. for k in range(12)])
+    tags=E[:,f['tag']].T
+    norm=np.maximum(1,tags.sum(0))**.55
+    compat=np.eye(len(TAGS),dtype='f')
+    for clash in ['春夏秋冬','晓暮','晓夜','雨雪']:
+        for x in clash:
+            for y in clash:
+                if x!=y:compat[TAGS.index(x),TAGS.index(y)]=-2.25
+    for a,b in ['雪夏','庭江']:
+        if b in TAGS: compat[TAGS.index(a),TAGS.index(b)]=compat[TAGS.index(b),TAGS.index(a)]=-.45
+    linear('title','tag',2.55*(compat@tags)/norm)
+    linear('title','spell',3.0*E[:,f['spell']].T)
+    linear('scene','tag',1.12*(compat@tags)/norm)
+    # Lexical arguments are not hard filters. They are read through ReLU.
+    take=np.array([[a in x['take'] for x in rows] for a in args],dtype='f')
+    rect('link','arg',[1,2,4,5,7,8,11],take*17)
+    rect('rhyme','rhyme',[10],E[:,f['rhyme']].T*27)
+    rect('turn','turn',[9,10,11],E[:,f['turn']].T*2.5)
+    rect('balance','arg',[3],-E[:,f['arg']].T*6.)
+    rect('balance','tag',[3,5,8,11],-tags*.89)
+    restrictions={
+      'man':'画堂 小庭 竹扉 翠微 钓矶 碧流 荻花 柳枝', 'soul':'钓矶 远汀 古津 断桥 碧流 野田 麦田',
+      'boat':'画堂 小庭 竹扉 石门 野田 麦田 小楼 故园 古城 驿亭 驿楼 翠微',
+      'lamp':'江水 溪水 归客 乡梦 故山 远村 野田 麦田 翠微 远洲 浅滩 碧流 古城',
+      'shade':'孤枕 乡梦 归梦 村舍 村巷', 'rain':'云岭 千嶂 归梦 乡梦',
+      'sound':'归艇 孤艇 行客 归客 书案 素笺 客心', 'mist':'窗纸 归梦 乡梦',
+      'tide':'松径 孤寺 空谷 书案 归梦 乡梦 征马','bird':'书案 孤枕 乡梦 归梦 梦魂 客心 素笺',
+      'stream':'画堂 小庭 竹扉 翠微 故山 野田 麦田 远洲 客舟 钓舟 画船 素笺 客心 古城 驿亭 短篷',
+      'wind':'野田 画堂 碧苔 素笺 苇丛 古墙',
+      'out':'夜漏 夜雨 细雨', 'by':'旧宅 旧井 故址 古道 石径 野径 鸟道',
+      'guess':'麦苗 故园 远村 小庭 一峰 一江 一溪 一庭 一窗 万山 半床',
+      'deep':'一村 石桥 一峰', 'far':'一庭 一窗 半床 绿苔 碧苔 径苔 月钩 月痕',
+      'near':'小庭 故园 半床 一窗 远村 石桥 一江 一溪 一村'}
+    forbid=np.array([[x['w'] in restrictions.get(a,'').split() for x in rows] for a in args],dtype='f')
+    rect('agent','arg',[2,5,8,11],-forbid*11)
+    incompatible=np.where(compat<-1.,-1.,0.)
+    rect('scene','tag',list(range(1,12)),(incompatible@tags)*14,.016)
+    # Content addressed predicate selection. Avoid impossible subjects for gated predicates.
+    ban={'圆':'晓星 一星 钓灯 烛花 月痕 远帆','红':'月钩 晓星 一星 月痕','青':'月钩 晓星 一星',
+         '斜':'烛花 钓灯', '黄':'月钩 一星 晓星','鸣':'雁行','归':'雁行','遥':'石桥'}
+    # Use specific feature pairs without complete phrases or line entries.
+    s=val('link','spell')
+    for k,v in ban.items():
+        for c in k:
+            if c in chars:
+                U[s.start+chars.index(c)]=np.array([-7. if x['slot']=='l' and x['w'] in v.split() else 0. for x in rows],dtype='f')
+    # Two complementary sensory channels in the first couplet.
+    contrast=np.zeros_like(tags)
+    for a,b in [('光','声'),('声','光'),('山','江'),('庭','山')]:
+        contrast[TAGS.index(a)]+=tags[TAGS.index(b)]*1.15
+    rect('balance','tag',[3],contrast)
+    mask=np.array([[x['slot']==s for x in rows] for s in ORDER])
+    # Orthographic constraint, not a semantic table.
+    shared=(E[:,f['spell']]@E[:,f['spell']].T)>0
+    W=np.array(W,dtype='f')
+    out=dict(E=E,P=P,gain=gain,src=np.array(chunks,dtype='i').T.copy(),
+             U=np.array(U,dtype='f'),gate=np.array(gates,dtype='i'),
+             bias=np.array(biases,dtype='f').T.copy(),W=W,mask=mask,shared=shared)
+    meta=dict(tags=TAGS,topic=TOPIC,chars=''.join(chars),heads=H,order=ORDER,
+              words=[x['w'] for x in rows],meter=METER,
+              fields={k:[v.start,v.stop] for k,v in f.items()})
+    return out,meta
+if __name__=='__main__':
+    assert not (HERE/'seal.json').exists(),'Build in a fresh directory'
+    out,meta=compile_weights(words())
+    np.savez_compressed(HERE/'weights.npz',**out)
+    (HERE/'model.json').write_text(json.dumps(meta,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
+    print(len(meta['words']),'tokens',sum(x.size for x in out.values() if x.dtype.kind=='f'),'floats')
+

@@ -1,0 +1,90 @@
+{
+  "full": {
+    "form": 1.0,
+    "tones": 1.0,
+    "rhyme": 1.0,
+    "ambiguous": 2.89844,
+    "unknown": 0.0,
+    "link": 1.0,
+    "title": 0.95312,
+    "distinct_chars": 1.0,
+    "poems": 128
+  },
+  "attention": {
+    "form": 1.0,
+    "tones": 1.0,
+    "rhyme": 0.25,
+    "ambiguous": 3.125,
+    "unknown": 0.0,
+    "link": 0.21429,
+    "title": 0.24219,
+    "distinct_chars": 1.0,
+    "poems": 8
+  },
+  "link": {
+    "form": 1.0,
+    "tones": 1.0,
+    "rhyme": 1.0,
+    "ambiguous": 2.72656,
+    "unknown": 0.0,
+    "link": 0.30022,
+    "title": 1.0,
+    "distinct_chars": 1.0,
+    "poems": 128
+  },
+  "rhyme": {
+    "form": 1.0,
+    "tones": 1.0,
+    "rhyme": 0.09375,
+    "ambiguous": 3.0625,
+    "unknown": 0.0,
+    "link": 1.0,
+    "title": 0.97656,
+    "distinct_chars": 1.0,
+    "poems": 128
+  },
+  "title": {
+    "form": 1.0,
+    "tones": 1.0,
+    "rhyme": 1.0,
+    "ambiguous": 2.90625,
+    "unknown": 0.0,
+    "link": 1.0,
+    "title": 0.28906,
+    "distinct_chars": 1.0,
+    "poems": 30
+  },
+  "agent": {
+    "form": 1.0,
+    "tones": 1.0,
+    "rhyme": 1.0,
+    "ambiguous": 2.89062,
+    "unknown": 0.0,
+    "link": 1.0,
+    "title": 0.96094,
+    "distinct_chars": 1.0,
+    "poems": 128
+  },
+  "ffn": {
+    "form": 1.0,
+    "tones": 1.0,
+    "rhyme": 0.05469,
+    "ambiguous": 2.5625,
+    "unknown": 0.0,
+    "link": 0.28237,
+    "title": 1.0,
+    "distinct_chars": 1.0,
+    "poems": 128
+  },
+  "uniform": {
+    "form": 1.0,
+    "tones": 1.0,
+    "rhyme": 0.03906,
+    "ambiguous": 3.0,
+    "unknown": 0.0,
+    "link": 0.51451,
+    "title": 0.85156,
+    "distinct_chars": 1.0,
+    "poems": 118
+  }
+}

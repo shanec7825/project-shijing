@@ -1,0 +1,8 @@
+{
+  "python": "3.11.16 (main, Sep  1 2026, 14:15:24) [MSC v.1944 64 bit (AMD64)]",
+  "torch": "2.10.0+cu128",
+  "numpy": "2.2.6",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "threads": 2,
+  "created": "2026-12-29T14:50:49+00:00"
+}

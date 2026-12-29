@@ -1,0 +1,11 @@
+{
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "seconds": 5.154915399994934,
+  "rank": 80,
+  "alphabet": 2304,
+  "poems": 52062,
+  "types": 7963,
+  "pairs": 671872,
+  "source": "4192b4937e179adc002a1e16f4034a11be6af5271fd0cb13bd55155c6f5e0ea2"
+}

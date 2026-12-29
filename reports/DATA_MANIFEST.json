@@ -1,0 +1,158 @@
+{
+  "sources": [
+    {
+      "name": "chinese-poetry archive",
+      "url": "https://codeload.github.com/chinese-poetry/chinese-poetry/zip/b8594f81a89752241442f2ce267d6f66f96704ee",
+      "license": "MIT; see licenses/chinese-poetry.txt",
+      "downloaded_utc": "2026-12-29T14:21:19.972474+00:00",
+      "bytes": 95762039,
+      "sha256": "76d51555298b4e210cd2ae77158e09dc7e75f9f3fcf8315be79a15b8c5b8ea0c",
+      "scale": 2313,
+      "use": "原始容器，分项见下",
+      "construct": "B 仅唐诗训练作者",
+      "independent": "仅留出部分",
+      "quality": "存在繁简异体、缺字、重复、标点与题注噪声"
+    },
+    {
+      "name": "OpenCC TSCharacters (opencc-python-reimplemented 0.1.7)",
+      "url": "https://pypi.org/project/opencc-python-reimplemented/0.1.7/",
+      "license": "Apache License, package metadata",
+      "downloaded_utc": "2026-12-29T14:31:05+00:00",
+      "bytes": 34627,
+      "sha256": "6b5a0a799bea2bb22c001f635eaa3fc2904310f0c08addbff275477a80ecf09a",
+      "scale": 4113,
+      "use": "首候选单字繁转简",
+      "quality": "非语境转换，可能合并异字",
+      "construct": "B 预处理",
+      "independent": "通用预处理",
+      "source_file_mtime": "2026-12-28T08:36:15.454155+00:00",
+      "timestamp_note": "本项目的安装记录时间，以 work/deps 下 INSTALLER 为据；缓存文件本身的时间另列。"
+    },
+    {
+      "name": "平水韵",
+      "url": "https://zh.wikisource.org/zh-hans/平水韵",
+      "revision": "8264804 (本次下载)",
+      "license": "古代韵书公版，维基文库页面依其 CC BY-SA 条款，原页不随模型发布",
+      "downloaded_utc": "2026-12-29T14:22:17.858497+00:00",
+      "bytes": 112763,
+      "sha256": "e2657b900462aae499c96357f52333167a66a68d8822ba59622078d7cf4f4926",
+      "scale": 106,
+      "use": "每部正文首段，不取【词】补表，校对可能读音",
+      "quality": "异体缺字、多音未消歧；开发可见",
+      "construct": "无自动写入参数",
+      "independent": "外部规则核验，非盲测"
+    },
+    {
+      "name": "tang",
+      "url": "https://codeload.github.com/chinese-poetry/chinese-poetry/zip/b8594f81a89752241442f2ce267d6f66f96704ee",
+      "downloaded_utc": "2026-12-29T14:21:19.972474+00:00",
+      "license": "MIT",
+      "files": 58,
+      "path_regex": "/全唐诗/poet\\.tang\\.\\d+\\.json$",
+      "bytes": 25585610,
+      "scale": {
+        "raw": 57607,
+        "train": 52062,
+        "train_segments": 480055,
+        "train_5": 306908,
+        "hold": 2836,
+        "hold_segments": 20850,
+        "hold_5": 11351,
+        "duplicate": 893,
+        "dev": 1545,
+        "dev_segments": 12235,
+        "dev_5": 5301,
+        "invalid": 271
+      },
+      "use": "训练/开发/留出",
+      "construct": "B train",
+      "independent": "hold",
+      "quality": "过滤非纯汉字片段及跨分区全篇重复，诗句变体、局部重复及作者异名仍有可能"
+    },
+    {
+      "name": "song",
+      "url": "https://codeload.github.com/chinese-poetry/chinese-poetry/zip/b8594f81a89752241442f2ce267d6f66f96704ee",
+      "downloaded_utc": "2026-12-29T14:21:19.972474+00:00",
+      "license": "MIT",
+      "files": 255,
+      "path_regex": "/全唐诗/poet\\.song\\.\\d+\\.json$",
+      "bytes": 109125088,
+      "scale": {
+        "raw": 254248,
+        "song": 252833,
+        "song_segments": 2181105,
+        "song_5": 1004642,
+        "duplicate": 1364,
+        "invalid": 51
+      },
+      "use": "跨体裁或朝代查重及外部语言诊断",
+      "construct": false,
+      "independent": true,
+      "quality": "过滤非纯汉字片段及跨分区全篇重复，诗句变体、局部重复及作者异名仍有可能"
+    },
+    {
+      "name": "ci",
+      "url": "https://codeload.github.com/chinese-poetry/chinese-poetry/zip/b8594f81a89752241442f2ce267d6f66f96704ee",
+      "downloaded_utc": "2026-12-29T14:21:19.972474+00:00",
+      "license": "MIT",
+      "files": 22,
+      "path_regex": "/宋词/ci\\.song\\.\\d+\\.json$",
+      "bytes": 8858916,
+      "scale": {
+        "raw": 21050,
+        "ci": 20939,
+        "ci_segments": 287968,
+        "ci_5": 57204,
+        "duplicate": 94,
+        "invalid": 17
+      },
+      "use": "跨体裁或朝代查重及外部语言诊断",
+      "construct": false,
+      "independent": true,
+      "quality": "过滤非纯汉字片段及跨分区全篇重复，诗句变体、局部重复及作者异名仍有可能"
+    }
+  ],
+  "splits": {
+    "train": {
+      "poems": 52062,
+      "authors": 3266,
+      "segments": 480055,
+      "five": 306908,
+      "bytes": 8536192,
+      "sha256": "4192b4937e179adc002a1e16f4034a11be6af5271fd0cb13bd55155c6f5e0ea2"
+    },
+    "dev": {
+      "poems": 1545,
+      "authors": 183,
+      "segments": 12235,
+      "five": 5301,
+      "bytes": 225214,
+      "sha256": "fbc9cf1e57cd6983e85a8739cf35fd82bff5af409ce727e5e4486b73204ecb0f"
+    },
+    "hold": {
+      "poems": 2836,
+      "authors": 169,
+      "segments": 20850,
+      "five": 11351,
+      "bytes": 363807,
+      "sha256": "c04985e62759a17d70208132ab5c70a824c60f258b7c646f047d3ca0ed040f10"
+    },
+    "song": {
+      "poems": 252833,
+      "authors": 8825,
+      "segments": 2181105,
+      "five": 1004642,
+      "bytes": 41248350,
+      "sha256": "f0ad64e0fabd95acc4ba3b9a30dcc3007c2ff7835d7ec96e4711dfd352b856f2"
+    },
+    "ci": {
+      "poems": 20939,
+      "authors": 1484,
+      "segments": 287968,
+      "five": 57204,
+      "bytes": 4489516,
+      "sha256": "857f6ccc4677ff248d9c415fbe332db37f9dcc94448879b006bc8b1fe55896dc"
+    }
+  },
+  "method": "train/dev/hold by sha256(canonical author) mod 20. First exact poem wins, Tang before Song before ci."
+}

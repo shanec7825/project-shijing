@@ -1,0 +1,138 @@
+{
+  "A_full": {
+    "bits": 10.477639299093214,
+    "unique": 1136,
+    "rhymes": 384,
+    "valency": 1.0,
+    "title": 339,
+    "changed": 0
+  },
+  "A_rhyme": {
+    "bits": 10.313074096296164,
+    "unique": 1107,
+    "rhymes": 25,
+    "valency": 1.0,
+    "title": 341,
+    "changed": 365
+  },
+  "A_link": {
+    "bits": 10.564127610261085,
+    "unique": 1374,
+    "rhymes": 384,
+    "valency": 0.29464285714285715,
+    "title": 366,
+    "changed": 384
+  },
+  "A_attention": {
+    "bits": 10.734231956503857,
+    "unique": 64,
+    "rhymes": 0,
+    "valency": 0.25892857142857145,
+    "title": 90,
+    "changed": 384
+  },
+  "A_single": {
+    "bits": 10.740299017693587,
+    "unique": 845,
+    "rhymes": 384,
+    "valency": 1.0,
+    "title": 317,
+    "changed": 322
+  },
+  "B_full": {
+    "bits": 9.579752613039286,
+    "unique": 1050,
+    "rhymes": 384,
+    "valency": 0.9996279761904762,
+    "title": 350,
+    "changed": 0
+  },
+  "B_stats": {
+    "bits": 10.092659110318161,
+    "unique": 1109,
+    "rhymes": 384,
+    "valency": 0.9996279761904762,
+    "title": 331,
+    "changed": 371
+  },
+  "B_intent": {
+    "bits": 9.613770503275347,
+    "unique": 1093,
+    "rhymes": 384,
+    "valency": 1.0,
+    "title": 334,
+    "changed": 296
+  },
+  "B_local": {
+    "bits": 9.72969305347096,
+    "unique": 1079,
+    "rhymes": 384,
+    "valency": 0.9996279761904762,
+    "title": 347,
+    "changed": 282
+  },
+  "B_skip": {
+    "bits": 9.567777893355506,
+    "unique": 1035,
+    "rhymes": 384,
+    "valency": 0.9996279761904762,
+    "title": 345,
+    "changed": 112
+  },
+  "B_context": {
+    "bits": 9.686899972926971,
+    "unique": 1099,
+    "rhymes": 384,
+    "valency": 1.0,
+    "title": 345,
+    "changed": 180
+  },
+  "B_prior": {
+    "bits": 9.820679964196275,
+    "unique": 1103,
+    "rhymes": 384,
+    "valency": 0.9996279761904762,
+    "title": 348,
+    "changed": 210
+  },
+  "B_discourse": {
+    "bits": 9.539779501886462,
+    "unique": 1088,
+    "rhymes": 384,
+    "valency": 0.9996279761904762,
+    "title": 348,
+    "changed": 202
+  },
+  "B_rhyme": {
+    "bits": 9.374686231612488,
+    "unique": 950,
+    "rhymes": 19,
+    "valency": 0.9981398809523809,
+    "title": 334,
+    "changed": 370
+  },
+  "B_link": {
+    "bits": 9.96947367976309,
+    "unique": 1352,
+    "rhymes": 384,
+    "valency": 0.23251488095238096,
+    "title": 360,
+    "changed": 384
+  },
+  "B_attention": {
+    "bits": 10.002106826848374,
+    "unique": 64,
+    "rhymes": 24,
+    "valency": 0.15178571428571427,
+    "title": 85,
+    "changed": 384
+  },
+  "B_single": {
+    "bits": 9.750317743253833,
+    "unique": 848,
+    "rhymes": 384,
+    "valency": 0.9910714285714286,
+    "title": 314,
+    "changed": 335
+  }
+}

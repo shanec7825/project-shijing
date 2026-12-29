@@ -1,0 +1,6 @@
+# Sealed sources and reference results have byte-level checksums.
+* -text
+*.npz binary
+*.json linguist-generated
+*.ipynb linguist-documentation
+runs/** linguist-vendored

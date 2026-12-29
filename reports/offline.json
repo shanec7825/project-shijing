@@ -1,0 +1,14 @@
+{
+  "A": {
+    "offline": "竹影摇波面，寒灯映古墙。无眠开故纸，只剩磬声长。",
+    "attention_error": 0.0,
+    "edge_inputs": 4,
+    "empty_prompt": "旭日临孤寺，清风冷征衣。凝眸窥鹤影，但见宿鸦飞。"
+  },
+  "B": {
+    "offline": "烛影明深院，寒风拂早梅。灯前开短札，坐久步声来。",
+    "attention_error": 0.0,
+    "edge_inputs": 4,
+    "empty_prompt": "晓日临沙渚，蝉声入竹林。津头潮落尽，独有石苔深。"
+  }
+}

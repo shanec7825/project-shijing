@@ -1,0 +1,22 @@
+[
+  {
+    "group": "A",
+    "label": "A two",
+    "width": 2
+  },
+  {
+    "group": "A",
+    "label": "A sixteen",
+    "width": 16
+  },
+  {
+    "group": "B",
+    "label": "B two",
+    "width": 2
+  },
+  {
+    "group": "B",
+    "label": "B sixteen",
+    "width": 16
+  }
+]

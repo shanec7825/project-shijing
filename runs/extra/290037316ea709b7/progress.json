@@ -1,0 +1,42 @@
+{
+  "0": {
+    "group": "A",
+    "count": 128,
+    "seconds": 0.68,
+    "sha256": "525f045cd9167f31119d2de2b51d3a46db59b9f1668878500758d7e3c30189b1",
+    "tone": 128,
+    "rhyme": 128,
+    "unique_lines": 378,
+    "hit": 118
+  },
+  "1": {
+    "group": "A",
+    "count": 128,
+    "seconds": 0.192,
+    "sha256": "718b7b043717b69e677bb1eae43a2a12a487709f50acd0ab8804d1af05f83c19",
+    "tone": 128,
+    "rhyme": 128,
+    "unique_lines": 445,
+    "hit": 124
+  },
+  "2": {
+    "group": "B",
+    "count": 128,
+    "seconds": 0.156,
+    "sha256": "dca80f797116775f7c2c7a4d1d9d5c5b104db0047c1375a37a1af7102d7d8c73",
+    "tone": 128,
+    "rhyme": 128,
+    "unique_lines": 385,
+    "hit": 123
+  },
+  "3": {
+    "group": "B",
+    "count": 128,
+    "seconds": 0.244,
+    "sha256": "858f56584a8425b983f9606c801a8404f1cac4c6b466367fbb8ac2b3ed4ca2d7",
+    "tone": 128,
+    "rhyme": 128,
+    "unique_lines": 438,
+    "hit": 125
+  }
+}

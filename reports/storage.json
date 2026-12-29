@@ -1,0 +1,356 @@
+{
+  "A": {
+    "files": {
+      "build.py": 6913,
+      "lexicon.py": 13615,
+      "model.json": 6280,
+      "model.py": 4211,
+      "seal.json": 437,
+      "weights.npz": 25064
+    },
+    "arrays": {
+      "E": {
+        "shape": [
+          482,
+          478
+        ],
+        "dtype": "float32",
+        "scalars": 230396,
+        "nnz": 2530,
+        "bytes": 921584
+      },
+      "P": {
+        "shape": [
+          7,
+          12,
+          12
+        ],
+        "dtype": "float32",
+        "scalars": 1008,
+        "nnz": 68,
+        "bytes": 4032
+      },
+      "gain": {
+        "shape": [
+          7
+        ],
+        "dtype": "float32",
+        "scalars": 7,
+        "nnz": 2,
+        "bytes": 28
+      },
+      "src": {
+        "shape": [
+          2,
+          1070
+        ],
+        "dtype": "int32",
+        "scalars": 2140,
+        "nnz": 1757,
+        "bytes": 8560
+      },
+      "U": {
+        "shape": [
+          1070,
+          482
+        ],
+        "dtype": "float32",
+        "scalars": 515740,
+        "nnz": 3796,
+        "bytes": 2062960
+      },
+      "gate": {
+        "shape": [
+          314
+        ],
+        "dtype": "int32",
+        "scalars": 314,
+        "nnz": 314,
+        "bytes": 1256
+      },
+      "bias": {
+        "shape": [
+          12,
+          314
+        ],
+        "dtype": "float32",
+        "scalars": 3768,
+        "nnz": 3768,
+        "bytes": 15072
+      },
+      "W": {
+        "shape": [
+          314,
+          482
+        ],
+        "dtype": "float32",
+        "scalars": 151348,
+        "nnz": 3293,
+        "bytes": 605392
+      },
+      "mask": {
+        "shape": [
+          12,
+          482
+        ],
+        "dtype": "bool",
+        "scalars": 5784,
+        "nnz": 482,
+        "bytes": 5784
+      },
+      "shared": {
+        "shape": [
+          482,
+          482
+        ],
+        "dtype": "bool",
+        "scalars": 232324,
+        "nnz": 3766,
+        "bytes": 232324
+      }
+    },
+    "weight_values": 902267,
+    "nonzero": 13457,
+    "all_array_bytes": 3856992,
+    "index_mask_values": 240562,
+    "vocab": 482,
+    "full_bytes": 59526,
+    "runtime_bytes": 38561,
+    "complete_files": {
+      "A/build.py": 6913,
+      "A/lexicon.py": 13615,
+      "A/model.json": 6280,
+      "A/model.py": 4211,
+      "A/seal.json": 437,
+      "A/weights.npz": 25064,
+      "shijing.py": 3006,
+      "启动作诗.cmd": 587,
+      "requirements.txt": 23
+    },
+    "complete_bytes": 60136,
+    "build_inputs_bytes": 0,
+    "byte_per_entry": 124.76348547717842,
+    "v1_public_file_bytes": {
+      "A/build.py": 6913,
+      "A/lexicon.py": 13615,
+      "A/model.json": 6280,
+      "A/model.py": 4211,
+      "A/seal.json": 437,
+      "A/weights.npz": 25064,
+      "shijing.py": 3006,
+      "启动作诗.cmd": 495,
+      "requirements.txt": 23
+    },
+    "v1_public_total": 60044
+  },
+  "B": {
+    "files": {
+      "build.py": 14805,
+      "lexemes.json": 77246,
+      "lexicon.py": 1398,
+      "model.json": 15846,
+      "model.py": 5850,
+      "poetics.py": 4050,
+      "seal.json": 705,
+      "statistics_b.py": 5321,
+      "weights.npz": 313542
+    },
+    "arrays": {
+      "E": {
+        "shape": [
+          776,
+          589
+        ],
+        "dtype": "float64",
+        "scalars": 457064,
+        "nnz": 4776,
+        "bytes": 3656512
+      },
+      "P": {
+        "shape": [
+          7,
+          12,
+          12
+        ],
+        "dtype": "float32",
+        "scalars": 1008,
+        "nnz": 68,
+        "bytes": 4032
+      },
+      "gain": {
+        "shape": [
+          7
+        ],
+        "dtype": "float32",
+        "scalars": 7,
+        "nnz": 2,
+        "bytes": 28
+      },
+      "src": {
+        "shape": [
+          2,
+          847
+        ],
+        "dtype": "int32",
+        "scalars": 1694,
+        "nnz": 1257,
+        "bytes": 6776
+      },
+      "U": {
+        "shape": [
+          847,
+          776
+        ],
+        "dtype": "float32",
+        "scalars": 657272,
+        "nnz": 6114,
+        "bytes": 2629088
+      },
+      "gate": {
+        "shape": [
+          396
+        ],
+        "dtype": "int32",
+        "scalars": 396,
+        "nnz": 396,
+        "bytes": 1584
+      },
+      "bias": {
+        "shape": [
+          12,
+          396
+        ],
+        "dtype": "float32",
+        "scalars": 4752,
+        "nnz": 4752,
+        "bytes": 19008
+      },
+      "W": {
+        "shape": [
+          396,
+          776
+        ],
+        "dtype": "float32",
+        "scalars": 307296,
+        "nnz": 6034,
+        "bytes": 1229184
+      },
+      "mask": {
+        "shape": [
+          12,
+          776
+        ],
+        "dtype": "bool",
+        "scalars": 9312,
+        "nnz": 776,
+        "bytes": 9312
+      },
+      "shared": {
+        "shape": [
+          776,
+          776
+        ],
+        "dtype": "bool",
+        "scalars": 602176,
+        "nnz": 8634,
+        "bytes": 602176
+      },
+      "prior": {
+        "shape": [
+          776
+        ],
+        "dtype": "float32",
+        "scalars": 776,
+        "nnz": 776,
+        "bytes": 3104
+      },
+      "stats8": {
+        "shape": [
+          776,
+          482
+        ],
+        "dtype": "int8",
+        "scalars": 374032,
+        "nnz": 119672,
+        "bytes": 374032
+      },
+      "stats8_scale": {
+        "shape": [
+          482
+        ],
+        "dtype": "float32",
+        "scalars": 482,
+        "nnz": 482,
+        "bytes": 1928
+      },
+      "chars8": {
+        "shape": [
+          2304,
+          80
+        ],
+        "dtype": "int8",
+        "scalars": 184320,
+        "nnz": 182054,
+        "bytes": 184320
+      },
+      "chars8_scale": {
+        "shape": [
+          80
+        ],
+        "dtype": "float32",
+        "scalars": 80,
+        "nnz": 80,
+        "bytes": 320
+      }
+    },
+    "weight_values": 1987089,
+    "nonzero": 324810,
+    "all_array_bytes": 8721404,
+    "index_mask_values": 613578,
+    "vocab": 776,
+    "full_bytes": 441769,
+    "runtime_bytes": 338244,
+    "complete_files": {
+      "B/build.py": 14805,
+      "B/lexemes.json": 77246,
+      "B/lexicon.py": 1398,
+      "B/model.json": 15846,
+      "B/model.py": 5850,
+      "B/poetics.py": 4050,
+      "B/seal.json": 705,
+      "B/statistics_b.py": 5321,
+      "B/weights.npz": 313542,
+      "shijing.py": 3006,
+      "启动作诗.cmd": 587,
+      "requirements.txt": 23,
+      "lab/data.py": 5973,
+      "lab/state.py": 4928,
+      "lab/prosody.py": 1646,
+      "licenses/chinese-poetry.txt": 1076,
+      "requirements-build.txt": 67
+    },
+    "complete_bytes": 456069,
+    "build_inputs_bytes": 8570819,
+    "byte_per_entry": 587.7177835051547,
+    "v1_public_file_bytes": {
+      "B/build.py": 14805,
+      "B/lexemes.json": 77246,
+      "B/lexicon.py": 1398,
+      "B/model.json": 15846,
+      "B/model.py": 5850,
+      "B/poetics.py": 4050,
+      "B/seal.json": 705,
+      "B/statistics_b.py": 5321,
+      "B/weights.npz": 313542,
+      "shijing.py": 3006,
+      "启动作诗.cmd": 495,
+      "requirements.txt": 23,
+      "lab/data.py": 5927,
+      "lab/state.py": 4443,
+      "lab/prosody.py": 1646,
+      "licenses/chinese-poetry.txt": 1076,
+      "requirements-build.txt": 67
+    },
+    "v1_public_total": 455446
+  }
+}

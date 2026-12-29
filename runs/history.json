@@ -1,0 +1,163 @@
+[
+  {
+    "id": "START",
+    "time": "2026-12-29T14:23:44+00:00",
+    "message": "先做仄起首句不入韵五绝。A 手写，B 在 A 封存后开始。",
+    "evidence": "",
+    "status": "done"
+  },
+  {
+    "id": "A0",
+    "time": "2026-12-29T14:31:40+00:00",
+    "message": "A 已封存。开发集 128 首。合韵 100.0%，关闭取韵头 9.4%。平仄仅为韵表可能读音。",
+    "evidence": "runs/A/check.json",
+    "status": "done"
+  },
+  {
+    "id": "DATA",
+    "time": "2026-12-29T14:33:03+00:00",
+    "message": "完成分区，唐诗构造 52062 篇，持出作者 169，宋诗及宋词不参与选参。",
+    "evidence": "reports/DATA_MANIFEST.json",
+    "status": "done"
+  },
+  {
+    "id": "B0",
+    "time": "2026-12-29T14:35:40+00:00",
+    "message": "已用 NVIDIA GeForce RTX 4060 Laptop GPU 构造 2304 字、80 维同篇关联和跨词证据。",
+    "evidence": "runs/B/statistics.json",
+    "status": "done"
+  },
+  {
+    "id": "B1",
+    "time": "2026-12-29T14:35:42+00:00",
+    "message": "完成开发对照 7 条件 × 128 首，设备 cuda。指标顺序为多样性、留出二字转移、训练撞句、题字命中、音韵。",
+    "evidence": "runs/B1/scan.json",
+    "status": "done"
+  },
+  {
+    "id": "B2",
+    "time": "2026-12-29T14:39:51+00:00",
+    "message": "完成开发对照 7 条件 × 128 首，设备 cuda。指标顺序为多样性、留出二字转移、训练撞句、题字命中、音韵。",
+    "evidence": "runs/B2/scan.json",
+    "status": "review"
+  },
+  {
+    "id": "B3",
+    "time": "2026-12-29T14:42:05+00:00",
+    "message": "完成开发对照 7 条件 × 128 首，设备 cuda。指标顺序为多样性、留出二字转移、训练撞句、题字命中、音韵。",
+    "evidence": "runs/B3/scan.json",
+    "status": "done"
+  },
+  {
+    "id": "B4",
+    "time": "2026-12-29T14:44:51+00:00",
+    "message": "完成开发对照 7 条件 × 128 首，设备 cuda。指标顺序为多样性、留出二字转移、训练撞句、题字命中、音韵。",
+    "evidence": "runs/B4/scan.json",
+    "status": "done"
+  },
+  {
+    "id": "B5",
+    "time": "2026-12-29T14:47:14+00:00",
+    "message": "完成开发对照 7 条件 × 128 首，设备 cuda。指标顺序为多样性、留出二字转移、训练撞句、题字命中、音韵。",
+    "evidence": "runs/B5/scan.json",
+    "status": "done"
+  },
+  {
+    "id": "B6",
+    "time": "2026-12-29T14:48:01+00:00",
+    "message": "完成开发对照 7 条件 × 128 首，设备 cuda。指标顺序为多样性、留出二字转移、训练撞句、题字命中、音韵。",
+    "evidence": "runs/B6/scan.json",
+    "status": "done"
+  },
+  {
+    "id": "B6",
+    "time": "2026-12-29T14:49:01+00:00",
+    "message": "完成开发对照 7 条件 × 128 首，设备 cuda。指标顺序为多样性、留出二字转移、训练撞句、题字命中、音韵。",
+    "evidence": "runs/B6/scan.json",
+    "status": "done"
+  },
+  {
+    "id": "B2",
+    "time": "2026-12-29T14:49:21+00:00",
+    "message": "B6 intent 冻结，开发集 434/512 种句子、原句碰撞 0。统计表 8 位量化与同构 FP32 同诗 122/128。",
+    "evidence": "reports/locked.json",
+    "status": "done"
+  },
+  {
+    "id": "SAMPLE",
+    "time": "2026-12-29T14:49:42+00:00",
+    "message": "封存后逐一生成预设 384 首/组，选定种子 71 的 12 题机洗顺序。",
+    "evidence": "reports/blind.json",
+    "status": "done"
+  },
+  {
+    "id": "TEST",
+    "time": "2026-12-29T14:50:49+00:00",
+    "message": "固定测试已完成。五字子串重合 A 4/1536、B 9/1536。规则核验存在多读字不确定性。",
+    "evidence": "reports/metrics.json",
+    "status": "done"
+  },
+  {
+    "id": "BLIND",
+    "time": "2026-12-29T14:53:31+00:00",
+    "message": "独立 AI 单评阅者。A 胜 3，B 胜 7，平 2。剔平双侧符号检验 p=0.344，不足以判胜。",
+    "evidence": "reports/盲评.md",
+    "status": "done"
+  },
+  {
+    "id": "CLOUD",
+    "time": "2026-12-29T14:56:47+00:00",
+    "message": "Colab CPU 独立实跑，A、B 各 384 首全文 SHA-256 均与本机一致。未核实付费档位。",
+    "evidence": "reports/colab.json",
+    "status": "done"
+  },
+  {
+    "id": "REPLAY",
+    "time": "2026-12-29T14:57:33+00:00",
+    "message": "按要求暂停在 DATA，恢复命令 python lab/replay.py。",
+    "evidence": "work/rebuild/0e68e80819cd",
+    "status": "paused"
+  },
+  {
+    "id": "REPLAY",
+    "time": "2026-12-29T14:57:48+00:00",
+    "message": "独立重建完成，768/768 首与封存版逐字相同；逐阶段摘要见报告。",
+    "evidence": "reports/replay.json",
+    "status": "done"
+  },
+  {
+    "id": "INTERVENE",
+    "time": "2026-12-29T14:58:28+00:00",
+    "message": "固定测试后进行结构内干预。统计通道、关系头、韵头、采样宽度分开检验，不再选模。",
+    "evidence": "reports/interventions.json",
+    "status": "done"
+  },
+  {
+    "id": "REPLAY",
+    "time": "2026-12-29T15:00:49+00:00",
+    "message": "按要求暂停在 DATA，恢复命令 python lab/replay.py。",
+    "evidence": "work/rebuild/f5c526f11db7",
+    "status": "paused"
+  },
+  {
+    "id": "REPLAY",
+    "time": "2026-12-29T15:01:03+00:00",
+    "message": "独立重建完成，768/768 首与封存版逐字相同；逐阶段摘要见报告。",
+    "evidence": "reports/replay.json",
+    "status": "done"
+  },
+  {
+    "id": "EXTRA-290037316ea709b7",
+    "time": "2026-12-29T15:02:48+00:00",
+    "message": "开发任务已完成 4/4。原模型与最佳状态保留。",
+    "evidence": "runs/extra/290037316ea709b7/progress.json",
+    "status": "done"
+  },
+  {
+    "id": "AUDIT",
+    "time": "2026-12-29T15:07:11+00:00",
+    "message": "第一轮研究已封存。A 与 B6 均可离线作五绝，重建两份权重完全一致，Colab 768 首复验通过。单名 AI 盲评 B 7 胜 A 3 胜 2 平，证据不足以判定胜负。",
+    "evidence": "reports/审计.md",
+    "status": "done"
+  }
+]

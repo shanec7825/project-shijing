@@ -1,0 +1,10 @@
+{
+  "url": "https://colab.research.google.com/github/shanec7825/project-shijing/blob/v1.0.0/Shijing.ipynb",
+  "device": "Google Compute Engine CPU",
+  "numpy": "2.4.6",
+  "torch": "2.14.1+cpu",
+  "A": "384 MATCH 785457f2fb6ea429 2.133 s",
+  "B": "384 MATCH bf1760114fe5b16e 1.432 s",
+  "verified": "Colab output and All changes saved",
+  "sha256": "564beea2d9bc434d30b0f8113283a0a0c1cc03fa3e1d44f57b71e7a8cec85d1e"
+}

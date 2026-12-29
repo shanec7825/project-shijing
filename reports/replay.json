@@ -1,0 +1,64 @@
+{
+  "run": "f5c526f11db7",
+  "steps": {
+    "A": {
+      "seconds": 0.443,
+      "digests": [
+        "048ffea84d5d7a4a86ced79f95ded51b5ff12cca5fb7593497795724ff1b8122",
+        "32d310341db55d531ced73c5814ba7b07b6a5c2f237d5953fb65ff0b661833e8",
+        "f9bd278b99e9dc4798bda84902e26008129f20ee4f8a09949bc348a1ced29202"
+      ],
+      "at": "2026-12-29T15:00:41+00:00"
+    },
+    "DATA": {
+      "seconds": 6.978,
+      "digests": [
+        "4192b4937e179adc002a1e16f4034a11be6af5271fd0cb13bd55155c6f5e0ea2",
+        "fbc9cf1e57cd6983e85a8739cf35fd82bff5af409ce727e5e4486b73204ecb0f",
+        "c04985e62759a17d70208132ab5c70a824c60f258b7c646f047d3ca0ed040f10",
+        "f0ad64e0fabd95acc4ba3b9a30dcc3007c2ff7835d7ec96e4711dfd352b856f2",
+        "857f6ccc4677ff248d9c415fbe332db37f9dcc94448879b006bc8b1fe55896dc",
+        "e2657b900462aae499c96357f52333167a66a68d8822ba59622078d7cf4f4926",
+        "76d51555298b4e210cd2ae77158e09dc7e75f9f3fcf8315be79a15b8c5b8ea0c"
+      ],
+      "at": "2026-12-29T15:00:49+00:00"
+    },
+    "STAT": {
+      "seconds": 8.515,
+      "digests": [
+        "5506b26eaaade080a9b903e59e2a35135296d91c3e1034e3a79e999b4d6cde38",
+        "a26208d3781336c9ec5bcd3733aecf8ea7e920dc26d2afb6fde6037d9a268fda"
+      ],
+      "at": "2026-12-29T15:00:57+00:00"
+    },
+    "B": {
+      "seconds": 2.174,
+      "digests": [
+        "ca8a57a3607c0139401c319487f071c9642c60c517ffb6255ab59763416879b2",
+        "03b9b3d909016f57adc2552b53e276e7582a03572a2f1fa759e446de615d39ab",
+        "849c842d9471f05a4a762be49259272b01ae0bb9da4e471fb2593b4733da52e6"
+      ],
+      "at": "2026-12-29T15:00:59+00:00"
+    },
+    "TEST": {
+      "seconds": 3.073,
+      "digests": [
+        "0298b9dc388e09dbf39d041b063ac2d08f337bb14be67a6f32d0d09d8c8d3c9a",
+        "1ccb63120098848d286e106a867f9209f5393e7410795c18c515656dfd953159"
+      ],
+      "at": "2026-12-29T15:01:03+00:00"
+    }
+  },
+  "matches": {
+    "A": {
+      "weight_hash_equal": true,
+      "poem_equal": 384,
+      "total": 384
+    },
+    "B": {
+      "weight_hash_equal": true,
+      "poem_equal": 384,
+      "total": 384
+    }
+  }
+}
